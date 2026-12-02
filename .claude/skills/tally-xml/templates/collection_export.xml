@@ -1,0 +1,30 @@
+<!-- Read objects with an inline TDL collection. Replace TYPE / FETCH / company. -->
+<ENVELOPE>
+  <HEADER>
+    <VERSION>1</VERSION>
+    <TALLYREQUEST>Export</TALLYREQUEST>
+    <TYPE>Collection</TYPE>
+    <ID>MyCollection</ID>
+  </HEADER>
+  <BODY>
+    <DESC>
+      <STATICVARIABLES>
+        <SVEXPORTFORMAT>$$SysName:XML</SVEXPORTFORMAT>
+        <SVCURRENTCOMPANY>Demo Traders Pvt Ltd</SVCURRENTCOMPANY>
+        <!-- optional period -->
+        <SVFROMDATE>20250401</SVFROMDATE>
+        <SVTODATE>20260331</SVTODATE>
+      </STATICVARIABLES>
+      <TDL>
+        <TDLMESSAGE>
+          <COLLECTION NAME="MyCollection" ISMODIFY="No">
+            <TYPE>Ledger</TYPE>
+            <!-- optional: only children of a group -->
+            <CHILDOF>Sundry Debtors</CHILDOF>
+            <FETCH>Name, Parent, OpeningBalance, ClosingBalance</FETCH>
+          </COLLECTION>
+        </TDLMESSAGE>
+      </TDL>
+    </DESC>
+  </BODY>
+</ENVELOPE>

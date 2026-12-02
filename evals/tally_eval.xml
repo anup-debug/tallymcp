@@ -1,0 +1,30 @@
+<!--
+  mcp-builder style evaluation. Answers are for the fake Tally data in tests/fake_tally.py
+  (run: uv run python tests/fake_tally.py --port 9000). All questions are read-only.
+-->
+<evaluation>
+  <qa_pair>
+    <question>What is the closing balance of the customer Sharma Traders, including whether it is Dr or Cr? Answer like "12345 Dr".</question>
+    <answer>30000 Dr</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the total of the debit column of the closing trial balance? Answer with a number only.</question>
+    <answer>180000</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which ledger was credited when the April 2025 rent was paid?</question>
+    <answer>Cash</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many vouchers were recorded between 1 April 2025 and 30 April 2025? Answer with a number only.</question>
+    <answer>4</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Of the ledgers under Sundry Creditors, which one has a non-zero closing balance?</question>
+    <answer>Gupta Suppliers</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Sharma Traders paid part of their dues into a bank account. What is the name of that bank ledger?</question>
+    <answer>HDFC Bank</answer>
+  </qa_pair>
+</evaluation>

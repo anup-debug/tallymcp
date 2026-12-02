@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    },
+    "tally": {
+      "command": "uv",
+      "args": ["run", "tallymcp"],
+      "env": {
+        "TALLY_URL": "${TALLY_URL:-http://localhost:9000}",
+        "TALLY_COMPANY": "${TALLY_COMPANY:-}",
+        "TALLY_ALLOW_WRITES": "${TALLY_ALLOW_WRITES:-0}"
+      }
+    }
+  }
+}
