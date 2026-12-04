@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.18",
+    "@astryxdesign/core": "^0.7.18",
+    "@astryxdesign/theme-neutral": "^0.7.18",
+    "@stylexjs/stylex": "^0.19.2"
+  }
+}
